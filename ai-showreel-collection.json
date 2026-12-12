@@ -1,0 +1,91 @@
+{
+  "collection": "AI-Assisted Video Projects \u2013 Showreel Collection",
+  "tools_and_software": [
+    "Higgsfield AI",
+    "ElevenLabs",
+    "FL Studio"
+  ],
+  "project_collection_count": 15,
+  "production_tools": {
+    "Higgsfield AI": "AI-generated visuals and video shots.",
+    "ElevenLabs": "AI voice generation and audio.",
+    "FL Studio": "Music production, sound design and audio editing."
+  },
+  "projects": [
+    {
+      "no": "01",
+      "project": "AI Video Project 01",
+      "link": "https://www.instagram.com/reel/DezGIroxODH/"
+    },
+    {
+      "no": "02",
+      "project": "AI Video Project 02",
+      "link": "https://www.instagram.com/reel/De_6jkcyPM_/"
+    },
+    {
+      "no": "03",
+      "project": "AI Video Project 03",
+      "link": "https://www.instagram.com/reel/De9WgrvxoXC/"
+    },
+    {
+      "no": "04",
+      "project": "AI Video Project 04",
+      "link": "https://www.instagram.com/reel/DewaYYIR-NQ/"
+    },
+    {
+      "no": "05",
+      "project": "AI Video Project 05",
+      "link": "https://www.instagram.com/reel/DerUna2RYXs/"
+    },
+    {
+      "no": "06",
+      "project": "AI Video Project 06",
+      "link": "https://www.instagram.com/reel/DejhdLsRWe3/"
+    },
+    {
+      "no": "07",
+      "project": "AI Video Project 07",
+      "link": "https://www.instagram.com/reel/Deg-YDNxBx8/"
+    },
+    {
+      "no": "08",
+      "project": "AI Video Project 08",
+      "link": "https://www.instagram.com/reel/DeecEsnRNhL/"
+    },
+    {
+      "no": "09",
+      "project": "AI Video Project 09",
+      "link": "https://www.instagram.com/reel/DebzFdGRYJq/"
+    },
+    {
+      "no": "10",
+      "project": "AI Video Project 10",
+      "link": "https://www.instagram.com/reel/Dd30NQuRldp/"
+    },
+    {
+      "no": "11",
+      "project": "AI Video Project 11",
+      "link": "https://www.instagram.com/reel/Dd1JqbnOFhf/"
+    },
+    {
+      "no": "12",
+      "project": "AI Video Project 12",
+      "link": "https://www.instagram.com/reel/DdoT1wmO9d_/"
+    },
+    {
+      "no": "13",
+      "project": "AI Video Project 13",
+      "link": "https://www.instagram.com/reel/DdbaOS4u1cU/"
+    },
+    {
+      "no": "14",
+      "project": "AI Video Project 14",
+      "link": "https://www.instagram.com/reel/DdTyb10RD7y/"
+    },
+    {
+      "no": "15",
+      "project": "AI Video Project 15",
+      "link": "https://www.instagram.com/reel/DdJRKpkRhfH/"
+    }
+  ]
+}
